@@ -312,5 +312,111 @@ INSERT INTO CONTACT VALUES (
     '0000000019', '0000000006', '2060000', 'Message',
     TO_DATE('2024-11-06', 'YYYY-MM-DD')
 );
+-- ============================================
+-- TICKETS
+-- ============================================
 
+INSERT INTO TICKET VALUES (
+    '0000000004', '00002',
+    'Verification of External Consultant Credentials',
+    'In-progress',
+    'Dear HR Support, We have an external consultant joining our joint project. Could you assist in verifying their credentials and employment eligibility according to your company policies?',
+    '4', NULL,
+    DATE '2025-12-11',
+    '002', '0000000016'
+);
+
+INSERT INTO TICKET VALUES (
+    '0000000002', '00004',
+    'Payment Confirmation Request',
+    'Open',
+    'Dear Finance Department, We would like to confirm whether my recent payment has been successfully received and processed.',
+    '3', NULL,
+    DATE '2025-10-01',
+    '004', '0000000014'
+);
+
+INSERT INTO TICKET VALUES (
+    '0000000005', '00005',
+    'Inquiry About Company Services',
+    'In-progress',
+    'Dear Support, We are interested in learning more about your company services. Could you provide detailed information and brochures?',
+    '2', NULL,
+    DATE '2025-07-21',
+    '003', '0000000011'
+);
+
+INSERT INTO TICKET VALUES (
+    '0000000001', '00006',
+    'Request for HR Compliance Documents',
+    'Closed',
+    'Hello, We need to review your HR compliance and policy documents relevant to our collaboration. Kindly provide the requested files.',
+    '2',
+    DATE '2025-03-01',
+    DATE '2025-02-25',
+    '002', '0000000016'
+);
+
+INSERT INTO TICKET VALUES (
+    '0000000003', '00003',
+    'Login Issue on Customer Portal',
+    'Closed',
+    'Hello IT Support, We are unable to log into the customer portal using our credentials. Please help me regain access.',
+    '5',
+    DATE '2025-12-13',
+    DATE '2025-12-03',
+    '001', '0000000012'
+);
+
+INSERT INTO TICKET VALUES (
+    '0000000006', '00001',
+    'Request for Quality Inspection Report',
+    'Open',
+    'Dear QA Support, Could you please share the quality inspection report for the products delivered to our company? We need it for our internal review.',
+    '3', NULL,
+    DATE '2025-12-09',
+    '006', '0000000015'
+);
+
+
+-- ============================================
+-- ATTACHMENTS
+-- Original metadata with placeholder BLOB data
+-- ============================================
+
+INSERT INTO ATTACHMENT VALUES (
+    '0001', '00002', '0000000004',
+    'Verification_Document.pdf',
+    EMPTY_BLOB()
+);
+
+INSERT INTO ATTACHMENT VALUES (
+    '0002', '00001', '0000000006',
+    'Quality_Report.pdf',
+    EMPTY_BLOB()
+);
+
+INSERT INTO ATTACHMENT VALUES (
+    '0003', '00004', '0000000002',
+    'Payment_Confirmation.pdf',
+    EMPTY_BLOB()
+);
+
+INSERT INTO ATTACHMENT VALUES (
+    '0004', '00005', '0000000005',
+    'Company_Services.pdf',
+    EMPTY_BLOB()
+);
+
+INSERT INTO ATTACHMENT VALUES (
+    '0005', '00006', '0000000001',
+    'HR_Compliance_Documents.pdf',
+    EMPTY_BLOB()
+);
+
+INSERT INTO ATTACHMENT VALUES (
+    '0006', '00003', '0000000003',
+    'Login_Issue_Details.pdf',
+    EMPTY_BLOB()
+);
 COMMIT;
