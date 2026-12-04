@@ -38,6 +38,12 @@ The database includes the following main entities:
 
 Primary and foreign keys are used to maintain relationships and referential integrity between the tables.
 
+## 🗺️ Relational Database Schema
+
+The following diagram illustrates the 10 database tables, their attributes, primary keys, foreign keys, and relationships.
+
+![Relational Database Schema](diagrams/database-schema.png)
+
 ## 🛠️ Technologies
 
 - SQL
