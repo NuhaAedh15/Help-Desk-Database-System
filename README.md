@@ -42,8 +42,7 @@ Primary and foreign keys are used to maintain relationships and referential inte
 
 The following diagram illustrates the 10 database tables, their attributes, primary keys, foreign keys, and relationships.
 
-![Relational Database Schema](diagrams/database-schema.png)
-
+![Relational Database Schema](diagrams/HelpDeskDBRM-2%20copy.png)
 ## 🛠️ Technologies
 
 - SQL
