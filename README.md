@@ -51,9 +51,11 @@ The following diagram illustrates the 10 database tables, their attributes, prim
 - Entity-Relationship Modeling (ERD)
 
 ## 📂 Project Structure
-
-```text
+```
 Help-Desk-Database-System/
+│
+├── diagrams/
+│   └── HelpDeskDBRM-2 copy.png
 │
 ├── sql/
 │   ├── create_tables.sql
