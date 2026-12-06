@@ -2,13 +2,13 @@
 
 A relational database system designed to support help desk operations by managing customers, support agents, tickets, departments, attachments, and knowledge-base resources.
 
-## 📌 Overview
+## Overview
 
 The Help Desk Database System was developed to organize and manage technical support operations within an organization. The system provides a structured way to track customer support tickets, assign support agents, manage departments, store attachments, and maintain troubleshooting resources through a knowledge base.
 
 The project covers the complete database development process, from conceptual database design and relational schema development to SQL implementation, queries, and views.
 
-## ✨ Features
+## Features
 
 - Customer and organization management
 - Support ticket tracking
@@ -21,7 +21,7 @@ The project covers the complete database development process, from conceptual da
 - SQL queries for retrieving and analyzing support data
 - Database views for simplified data access
 
-## 🗄️ Database Structure
+## Database Structure
 
 The database includes the following main entities:
 
@@ -38,19 +38,19 @@ The database includes the following main entities:
 
 Primary and foreign keys are used to maintain relationships and referential integrity between the tables.
 
-## 🗺️ Relational Database Schema
+## Relational Database Schema
 
 The following diagram illustrates the 10 database tables, their attributes, primary keys, foreign keys, and relationships.
 
 ![Relational Database Schema](diagrams/HelpDeskDBRM-2%20copy.png)
-## 🛠️ Technologies
+## Technologies
 
 - SQL
 - Oracle Database
 - Relational Database Design
 - Entity-Relationship Modeling (ERD)
 
-## 📂 Project Structure
+## Project Structure
 ```
 Help-Desk-Database-System/
 │
@@ -80,7 +80,7 @@ Contains SQL queries for retrieving information such as ticket assignments, cust
 **`views.sql`**  
 Creates database views for customer tickets and department tickets.
 
-## 🎓 Academic Project
+## Academic Project
 
 Developed as a team project for **CS 1370 – Principles of Database**.
 
