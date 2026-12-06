@@ -90,5 +90,4 @@ Developed as a team project for **CS 1370 – Principles of Database**.
 - Latifa Almugarry
 - Hanin Abdullah
 - Ayah Abuobeida
-- Fatima Badreddin
   
